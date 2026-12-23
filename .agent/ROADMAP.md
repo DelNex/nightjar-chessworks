@@ -1,0 +1,23 @@
+# Roadmap
+
+## M1 — Foundation
+- [ ] Establish Rust workspace, formatting, linting, CI, and project governance.
+- [ ] Pin Stockfish and Lc0 upstream commits; record provenance and license obligations.
+- [ ] Implement chess-domain validation and perft coverage, including special-rule positions.
+- [ ] Implement a robust UCI adapter and supervised engine processes.
+- [ ] Implement match control, color balancing, clocks, and termination handling.
+- [ ] Persist PGN, FEN, engine identities, settings, and reproducibility metadata.
+- [ ] Validate replay and baseline matches using recorded evidence.
+
+## M2 — Evaluation and tournament
+- [ ] Build paired, color-balanced tournament scheduling.
+- [ ] Add tactical, positional, and endgame test suites.
+- [ ] Add statistical comparison and promotion gates.
+
+## M3 — Independent evolution
+- [ ] Add isolated champion/challenger/archive tracks for each engine.
+- [ ] Record mistakes, alternatives, opponent responses, and reproducible positions.
+- [ ] Add controlled self-play and candidate evaluation workflows.
+- [ ] Preserve all checkpoints, datasets, and experiment outcomes.
+
+Milestones remain incomplete until required tests and evidence are present.
