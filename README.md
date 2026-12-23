@@ -20,7 +20,7 @@ A Rust workspace provides shared orchestration and experiment infrastructure whi
 - `crates/chess_domain` — chess positions, FEN parsing, legal moves, and perft validation.
 - `crates/chess_protocol` — typed UCI command formatting and engine-response parsing.
 - `crates/engine_adapter` — UCI subprocess launch, separate stdout/stderr readers, handshake deadlines, exit detection, graceful shutdown, and fake-engine tests.
-- `crates/match_controller` — planned clocks, turns, and game lifecycle.
+- `crates/match_controller` — alternating UCI turns, whole-search deadlines, legal-move enforcement, terminal result detection, and game records (clock management and paired scheduling remain planned).
 - `crates/game_storage` — planned PGN, FEN, and match metadata.
 - `crates/evaluation` — planned position and game analysis.
 - `crates/tournament` — planned paired, color-balanced competitions.
@@ -41,7 +41,7 @@ See [`docs/architecture/overview.md`](docs/architecture/overview.md) for the ini
 
 ## Development status
 
-**M1 foundation — in progress.** The Rust workspace, chess-domain crate, typed UCI protocol crate, and initial UCI subprocess supervisor are implemented and tested. Match orchestration, full rule coverage, actual Stockfish/Lc0 integration, and training/evolution workflows are not yet implemented. Milestones are only complete after required validation evidence is recorded.
+**M1 foundation — in progress.** The Rust workspace, chess-domain crate, typed UCI protocol, subprocess supervisor, and first match controller are implemented and tested. The controller runs complete games between UCI processes, enforces legal moves, and detects checkmate/draw outcomes. Clock management, paired tournament scheduling, persistent game records, complete special-rule validation, actual Stockfish/Lc0 integration, and training/evolution workflows are not yet implemented. Milestones are only complete after required validation evidence is recorded.
 
 ## Upstream projects
 

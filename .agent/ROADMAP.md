@@ -7,7 +7,8 @@
 - [x] Implement typed UCI command formatting and engine-output parsing.
 - [x] Implement supervised engine processes, UCI/readiness deadlines, exit detection, separate stderr capture, graceful shutdown, and fake-engine integration tests.
 - [ ] Add restart policy, bounded diagnostic retention, and platform-specific process/resource limits.
-- [ ] Implement match control, color balancing, clocks, and termination handling.
+- [x] Implement alternating match control, legal-move enforcement, game termination, and safety limits.
+- [ ] Add clock management and paired, color-balanced scheduling.
 - [ ] Persist PGN, FEN, engine identities, settings, and reproducibility metadata.
 - [ ] Validate replay and baseline matches using recorded evidence.
 

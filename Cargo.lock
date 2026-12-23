@@ -37,3 +37,13 @@ version = "0.1.0"
 dependencies = [
  "chess_protocol",
 ]
+
+[[package]]
+name = "match_controller"
+version = "0.1.0"
+dependencies = [
+ "chess_domain",
+ "chess_protocol",
+ "cozy-chess",
+ "engine_adapter",
+]

@@ -10,7 +10,7 @@ Each engine keeps its own upstream source, patch series, build configuration, ex
 
 ## Runtime shape
 
-The Rust workspace communicates with native engine processes through UCI. The `chess_protocol` crate owns typed command formatting and response parsing; `engine_adapter` supervises each child process, reads stdout and stderr on separate threads, performs UCI and readiness handshakes with deadlines, detects unexpected exits, and supports graceful quit with forced termination after a deadline. Legal-move checks, clocks, game termination, persistence, restart policy, and reproducible match metadata remain later layers. Stockfish and Lc0 keep their native build systems.
+The Rust workspace communicates with native engine processes through UCI. The `chess_protocol` crate owns typed command formatting and response parsing; `engine_adapter` supervises each child process, reads stdout and stderr on separate threads, performs UCI and readiness handshakes with deadlines, detects unexpected exits, and supports graceful quit with forced termination after a deadline. The `match_controller` crate alternates turns between explicitly assigned White and Black processes, sends the complete move history, enforces a whole-search response deadline, validates every best move against the current legal position, and returns a terminal game record. Clock management, paired color-swapped scheduling, persistence, restart policy, and reproducible match metadata remain later layers. Stockfish and Lc0 keep their native build systems.
 
 ## Fairness and reproducibility
 
