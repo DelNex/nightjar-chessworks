@@ -5,7 +5,8 @@
 - [ ] Pin Stockfish and Lc0 upstream commits; record provenance and license obligations.
 - [ ] Implement chess-domain validation and perft coverage, including special-rule positions.
 - [x] Implement typed UCI command formatting and engine-output parsing.
-- [ ] Implement supervised engine processes, deadlines, crash handling, and fake-engine integration tests.
+- [x] Implement supervised engine processes, UCI/readiness deadlines, exit detection, separate stderr capture, graceful shutdown, and fake-engine integration tests.
+- [ ] Add restart policy, bounded diagnostic retention, and platform-specific process/resource limits.
 - [ ] Implement match control, color balancing, clocks, and termination handling.
 - [ ] Persist PGN, FEN, engine identities, settings, and reproducibility metadata.
 - [ ] Validate replay and baseline matches using recorded evidence.

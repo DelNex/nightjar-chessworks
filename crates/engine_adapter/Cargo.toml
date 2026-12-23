@@ -1,0 +1,13 @@
+[package]
+name = "engine_adapter"
+version = "0.1.0"
+edition.workspace = true
+rust-version.workspace = true
+license = "MIT"
+description = "Supervised UCI engine subprocesses for Nightjar Chessworks"
+
+[dependencies]
+chess_protocol = { path = "../chess_protocol" }
+
+[lints]
+workspace = true
