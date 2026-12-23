@@ -4,7 +4,8 @@
 - [ ] Establish Rust workspace, formatting, linting, CI, and project governance.
 - [ ] Pin Stockfish and Lc0 upstream commits; record provenance and license obligations.
 - [ ] Implement chess-domain validation and perft coverage, including special-rule positions.
-- [ ] Implement a robust UCI adapter and supervised engine processes.
+- [x] Implement typed UCI command formatting and engine-output parsing.
+- [ ] Implement supervised engine processes, deadlines, crash handling, and fake-engine integration tests.
 - [ ] Implement match control, color balancing, clocks, and termination handling.
 - [ ] Persist PGN, FEN, engine identities, settings, and reproducibility metadata.
 - [ ] Validate replay and baseline matches using recorded evidence.

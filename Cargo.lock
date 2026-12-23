@@ -10,6 +10,13 @@ dependencies = [
 ]
 
 [[package]]
+name = "chess_protocol"
+version = "0.1.0"
+dependencies = [
+ "chess_domain",
+]
+
+[[package]]
 name = "cozy-chess"
 version = "0.3.4"
 source = "registry+https://github.com/rust-lang/crates.io-index"

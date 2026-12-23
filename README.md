@@ -18,7 +18,7 @@ These are starting points, not claims that either engine has already been modifi
 A Rust workspace provides shared orchestration and experiment infrastructure while the upstream engines retain their native build systems. Engines communicate through the UCI protocol as supervised subprocesses.
 
 - `crates/chess_domain` — chess positions, FEN parsing, legal moves, and perft validation.
-- `crates/chess_protocol` — planned UCI protocol handling.
+- `crates/chess_protocol` — typed UCI command formatting and engine-response parsing.
 - `crates/engine_adapter` — planned engine process adapters and supervision.
 - `crates/match_controller` — planned clocks, turns, and game lifecycle.
 - `crates/game_storage` — planned PGN, FEN, and match metadata.
@@ -41,7 +41,7 @@ See [`docs/architecture/overview.md`](docs/architecture/overview.md) for the ini
 
 ## Development status
 
-**M1 foundation — in progress.** The Rust workspace and first chess-domain crate are being established. UCI integration, match orchestration, full rule coverage, and training/evolution workflows are not yet implemented. Milestones are only complete after required validation evidence is recorded.
+**M1 foundation — in progress.** The Rust workspace, chess-domain crate, and typed UCI protocol crate are implemented with initial tests. Engine process supervision, match orchestration, full rule coverage, and training/evolution workflows are not yet implemented. Milestones are only complete after required validation evidence is recorded.
 
 ## Upstream projects
 

@@ -10,7 +10,7 @@ Each engine keeps its own upstream source, patch series, build configuration, ex
 
 ## Runtime shape
 
-The Rust workspace supervises native engine processes through UCI. It is responsible for process lifecycle, protocol deadlines, legal-move checks, clocks, game termination, persistence, and reproducible match metadata. Stockfish and Lc0 keep their native build systems.
+The Rust workspace communicates with native engine processes through UCI. The `chess_protocol` crate owns typed command formatting and response parsing; process lifecycle, protocol deadlines, legal-move checks, clocks, game termination, persistence, and reproducible match metadata are implemented in later layers. Stockfish and Lc0 keep their native build systems.
 
 ## Fairness and reproducibility
 
