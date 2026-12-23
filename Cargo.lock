@@ -39,6 +39,15 @@ dependencies = [
 ]
 
 [[package]]
+name = "game_storage"
+version = "0.1.0"
+dependencies = [
+ "chess_domain",
+ "cozy-chess",
+ "match_controller",
+]
+
+[[package]]
 name = "match_controller"
 version = "0.1.0"
 dependencies = [

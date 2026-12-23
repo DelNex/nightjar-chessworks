@@ -9,7 +9,9 @@
 - [ ] Add restart policy, bounded diagnostic retention, and platform-specific process/resource limits.
 - [x] Implement alternating match control, legal-move enforcement, game termination, and safety limits.
 - [ ] Add clock management and paired, color-balanced scheduling.
-- [ ] Persist PGN, FEN, engine identities, settings, and reproducibility metadata.
+- [x] Export tagged UCI-coordinate game archives with engine identities, revisions, binary/network hashes, settings, and hardware metadata.
+- [x] Derive and save replay-validated FEN snapshots.
+- [ ] Add standard SAN PGN export and archive import/round-trip validation.
 - [ ] Validate replay and baseline matches using recorded evidence.
 
 ## M2 — Evaluation and tournament

@@ -1,0 +1,15 @@
+[package]
+name = "game_storage"
+version = "0.1.0"
+edition.workspace = true
+rust-version.workspace = true
+license = "MIT"
+description = "Reproducible game records, coordinate-PGN export, and replay validation"
+
+[dependencies]
+cozy-chess.workspace = true
+chess_domain = { path = "../chess_domain" }
+match_controller = { path = "../match_controller" }
+
+[lints]
+workspace = true
