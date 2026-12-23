@@ -4,7 +4,7 @@ An experimental chess-engine competition where two independently evolving engine
 
 ## Project goal
 
-Build a reproducible environment for two distinct chess engines to compete, learn from verified results, and improve over time. The project will preserve each engine's code, weights, checkpoints, datasets, and experiment history independently.
+Build a reproducible environment for two distinct chess engines to compete, learn from verified results, and improve over time. The project preserves each engine's code, weights, checkpoints, datasets, and experiment history independently.
 
 ## Engine pair
 
@@ -15,19 +15,17 @@ These are starting points, not claims that either engine has already been modifi
 
 ## Architecture
 
-A Rust workspace will provide shared orchestration and experiment infrastructure while the upstream engines retain their native build systems. Engines will communicate through the UCI protocol as supervised subprocesses.
+A Rust workspace provides shared orchestration and experiment infrastructure while the upstream engines retain their native build systems. Engines communicate through the UCI protocol as supervised subprocesses.
 
-Planned workspace areas:
-
-- `crates/chess_domain` — positions, rules, and legal-move validation.
-- `crates/chess_protocol` — UCI protocol handling.
-- `crates/engine_adapter` — engine process adapters and supervision.
-- `crates/match_controller` — clocks, turns, and game lifecycle.
-- `crates/game_storage` — PGN, FEN, and match metadata.
-- `crates/evaluation` — position and game analysis.
-- `crates/tournament` — paired, color-balanced competitions.
-- `crates/resource_manager` — controlled compute budgets.
-- `crates/experiment_registry` — reproducibility and experiment records.
+- `crates/chess_domain` — chess positions, FEN parsing, legal moves, and perft validation.
+- `crates/chess_protocol` — planned UCI protocol handling.
+- `crates/engine_adapter` — planned engine process adapters and supervision.
+- `crates/match_controller` — planned clocks, turns, and game lifecycle.
+- `crates/game_storage` — planned PGN, FEN, and match metadata.
+- `crates/evaluation` — planned position and game analysis.
+- `crates/tournament` — planned paired, color-balanced competitions.
+- `crates/resource_manager` — planned controlled compute budgets.
+- `crates/experiment_registry` — planned reproducibility and experiment records.
 - `engines/bestbot` and `engines/counterself` — isolated engine sources, patches, and networks.
 
 See [`docs/architecture/overview.md`](docs/architecture/overview.md) for the initial design boundaries.
@@ -43,15 +41,15 @@ See [`docs/architecture/overview.md`](docs/architecture/overview.md) for the ini
 
 ## Development status
 
-**Planning / foundation stage.** The repository and initial architecture notes exist. Engine integration, match orchestration, tests, and training/evolution workflows are not yet implemented. Milestones will only be marked complete after their validation evidence is recorded.
+**M1 foundation — in progress.** The Rust workspace and first chess-domain crate are being established. UCI integration, match orchestration, full rule coverage, and training/evolution workflows are not yet implemented. Milestones are only complete after required validation evidence is recorded.
 
 ## Upstream projects
 
 - [Stockfish](https://github.com/official-stockfish/Stockfish)
 - [Leela Chess Zero](https://github.com/LeelaChessZero/lc0)
 
-Before integrating either engine, pin exact upstream commits, record build and network provenance, and review the applicable licenses. Do not assume that this repository's future code or bundled artifacts share one license without checking their origins.
+Before integrating either engine, pin exact upstream commits, record build and network provenance, and review applicable licenses. Do not assume this repository's future code or bundled artifacts share one license without checking their origins.
 
-## License
+## Licensing
 
-No project-wide license has been selected yet. Upstream engines and third-party components retain their own license obligations until a documented licensing decision is made.
+The `chess_domain` crate uses `cozy-chess` 0.3.4, licensed MIT. No project-wide license has been selected. Upstream engines and third-party components retain their own license obligations until a documented licensing decision is made.

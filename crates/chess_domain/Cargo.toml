@@ -1,0 +1,13 @@
+[package]
+name = "chess_domain"
+version = "0.1.0"
+edition.workspace = true
+rust-version.workspace = true
+license = "MIT"
+description = "Chess position and legal-move domain primitives for Nightjar Chessworks"
+
+[dependencies]
+cozy-chess.workspace = true
+
+[lints]
+workspace = true
